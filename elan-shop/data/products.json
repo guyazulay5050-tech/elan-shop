@@ -1,0 +1,302 @@
+[
+  {
+    "id": "p_cchc4th6w4vj",
+    "createdAt": "2026-06-22T13:22:21.487Z",
+    "name": "Graphic Tee",
+    "designer": "ÉLAN Atelier",
+    "category": "Shirts",
+    "price": 220,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "White"
+    ],
+    "stock": 40,
+    "description": "Premium cotton tee with an original ÉLAN graphic print.",
+    "image": "/shirts/tee-0.jpeg",
+    "image2": "",
+    "featured": true,
+    "sale": {
+      "active": true,
+      "discountPct": 43,
+      "endsAt": null,
+      "rolling": true,
+      "windowHours": 2
+    },
+    "fit": "contain"
+  },
+  {
+    "id": "p_a0yh4sx2w4vl",
+    "createdAt": "2026-06-22T13:22:21.489Z",
+    "name": "Graphic Tee",
+    "designer": "ÉLAN Atelier",
+    "category": "Shirts",
+    "price": 235,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "White"
+    ],
+    "stock": 40,
+    "description": "Premium cotton tee with an original ÉLAN graphic print.",
+    "image": "/shirts/tee-1.jpeg",
+    "image2": "",
+    "featured": true,
+    "sale": {
+      "active": true,
+      "discountPct": 43,
+      "endsAt": null,
+      "rolling": true,
+      "windowHours": 2
+    },
+    "fit": "contain"
+  },
+  {
+    "id": "p_aj3assd3w4vn",
+    "createdAt": "2026-06-22T13:22:21.491Z",
+    "name": "Graphic Tee",
+    "designer": "ÉLAN Atelier",
+    "category": "Shirts",
+    "price": 250,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "White"
+    ],
+    "stock": 40,
+    "description": "Premium cotton tee with an original ÉLAN graphic print.",
+    "image": "/shirts/tee-2.jpeg",
+    "image2": "",
+    "featured": true,
+    "sale": {
+      "active": true,
+      "discountPct": 43,
+      "endsAt": null,
+      "rolling": true,
+      "windowHours": 2
+    },
+    "fit": "contain"
+  },
+  {
+    "id": "p_gtpivl3vw4vo",
+    "createdAt": "2026-06-22T13:22:21.492Z",
+    "name": "Graphic Tee",
+    "designer": "ÉLAN Atelier",
+    "category": "Shirts",
+    "price": 265,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "White"
+    ],
+    "stock": 40,
+    "description": "Premium cotton tee with an original ÉLAN graphic print.",
+    "image": "/shirts/tee-3.jpeg",
+    "image2": "",
+    "featured": true,
+    "sale": {
+      "active": true,
+      "discountPct": 43,
+      "endsAt": null,
+      "rolling": false,
+      "windowHours": 2
+    },
+    "fit": "cover"
+  },
+  {
+    "id": "p_f7m1q2ntw4vq",
+    "createdAt": "2026-06-22T13:22:21.494Z",
+    "name": "Graphic Tee",
+    "designer": "ÉLAN Atelier",
+    "category": "Shirts",
+    "price": 280,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "White"
+    ],
+    "stock": 40,
+    "description": "Premium cotton tee with an original ÉLAN graphic print.",
+    "image": "/shirts/tee-4.jpeg",
+    "image2": "",
+    "featured": true,
+    "sale": {
+      "active": true,
+      "discountPct": 43,
+      "endsAt": null,
+      "rolling": true,
+      "windowHours": 2
+    },
+    "fit": "contain"
+  },
+  {
+    "id": "p_mqe00a01w4vr",
+    "createdAt": "2026-06-22T13:22:21.495Z",
+    "name": "Graphic Tee",
+    "designer": "ÉLAN Atelier",
+    "category": "Shirts",
+    "price": 295,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "White"
+    ],
+    "stock": 40,
+    "description": "Premium cotton tee with an original ÉLAN graphic print.",
+    "image": "/shirts/tee-5.jpeg",
+    "image2": "",
+    "featured": true,
+    "sale": {
+      "active": true,
+      "discountPct": 58,
+      "endsAt": null,
+      "rolling": true,
+      "windowHours": 2
+    },
+    "fit": "contain"
+  },
+  {
+    "id": "p_pr7c0khyw4vs",
+    "createdAt": "2026-06-22T13:22:21.496Z",
+    "name": "Graphic Tee",
+    "designer": "ÉLAN Atelier",
+    "category": "Shirts",
+    "price": 220,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "White"
+    ],
+    "stock": 40,
+    "description": "Premium cotton tee with an original ÉLAN graphic print.",
+    "image": "/shirts/tee-6.jpeg",
+    "image2": "",
+    "featured": false,
+    "sale": {
+      "active": true,
+      "discountPct": 39,
+      "endsAt": null,
+      "rolling": true,
+      "windowHours": 2
+    },
+    "fit": "contain"
+  },
+  {
+    "id": "p_ekh3bt59w4vt",
+    "createdAt": "2026-06-22T13:22:21.497Z",
+    "name": "Graphic Tee",
+    "designer": "ÉLAN Atelier",
+    "category": "Shirts",
+    "price": 235,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "White"
+    ],
+    "stock": 40,
+    "description": "Premium cotton tee with an original ÉLAN graphic print.",
+    "image": "/shirts/tee-7.jpeg",
+    "image2": "",
+    "featured": false,
+    "sale": {
+      "active": true,
+      "discountPct": 39,
+      "endsAt": null,
+      "rolling": true,
+      "windowHours": 2
+    },
+    "fit": "contain"
+  },
+  {
+    "id": "p_brhabcsmw4vv",
+    "createdAt": "2026-06-22T13:22:21.499Z",
+    "name": "Graphic Tee",
+    "designer": "ÉLAN Atelier",
+    "category": "Shirts",
+    "price": 250,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "White"
+    ],
+    "stock": 40,
+    "description": "Premium cotton tee with an original ÉLAN graphic print.",
+    "image": "/shirts/tee-8.jpeg",
+    "image2": "",
+    "featured": false,
+    "sale": {
+      "active": true,
+      "discountPct": 39,
+      "endsAt": null,
+      "rolling": true,
+      "windowHours": 2
+    },
+    "fit": "contain"
+  },
+  {
+    "id": "p_knlvvsmfw4vw",
+    "createdAt": "2026-06-22T13:22:21.500Z",
+    "name": "Graphic Tee",
+    "designer": "ÉLAN Atelier",
+    "category": "Shirts",
+    "price": 265,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "White"
+    ],
+    "stock": 40,
+    "description": "Premium cotton tee with an original ÉLAN graphic print.",
+    "image": "/shirts/tee-9.jpeg",
+    "image2": "",
+    "featured": false,
+    "sale": {
+      "active": true,
+      "discountPct": 39,
+      "endsAt": null,
+      "rolling": true,
+      "windowHours": 2
+    },
+    "fit": "contain"
+  }
+]

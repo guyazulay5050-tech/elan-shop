@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1100">
+  <defs>
+    <radialGradient id="bg" cx=".5" cy=".42" r=".75"><stop offset="0" stop-color="#f0ece4"/><stop offset="1" stop-color="#dcd4c6"/></radialGradient>
+    <linearGradient id="fab" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#17171d"/><stop offset="1" stop-color="#0d0d12"/></linearGradient>
+    <filter id="glow" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <linearGradient id="sg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff05a"/><stop offset=".5" stop-color="#ff4da8"/><stop offset="1" stop-color="#b026ff"/></linearGradient>
+      <linearGradient id="sg2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffd23f"/><stop offset=".5" stop-color="#ff2e93"/><stop offset="1" stop-color="#7b2ff7"/></linearGradient>
+  </defs>
+  <rect width="1000" height="1100" fill="url(#bg)"/>
+  <ellipse cx="500" cy="980" rx="300" ry="42" fill="#000" opacity=".10"/>
+  <path d="M335,150 C360,140 380,138 392,150 C420,196 580,196 608,150 C620,138 640,140 665,150 L835,250 C852,262 856,280 847,298 L788,424 C780,442 760,446 746,434 L726,418 L726,930 C726,953 711,968 688,968 L312,968 C289,968 274,953 274,930 L274,418 L254,434 C240,446 220,442 212,424 L153,298 C144,280 148,262 165,250 Z" fill="url(#fab)" stroke="rgba(0,0,0,.18)" stroke-width="2"/>
+  <path d="M392,150 C420,196 580,196 608,150" fill="none" stroke="#0d0d12" stroke-width="12" opacity=".8"/>
+  <path d="M386,158 C418,206 582,206 614,158" fill="none" stroke="rgba(0,0,0,.12)" stroke-width="3"/>
+  <g transform="translate(500 560)">
+      <clipPath id="sun"><rect x="-150" y="-170" width="300" height="170"/></clipPath>
+      <g clip-path="url(#sun)"><circle cx="0" cy="0" r="150" fill="url(#sg2)" filter="url(#glow)"/>
+      <rect x="-150" y="-40" width="300" height="10" fill="#15131f"/><rect x="-150" y="-18" width="300" height="12" fill="#15131f"/><rect x="-150" y="4" width="300" height="14" fill="#15131f"/><rect x="-150" y="26" width="300" height="16" fill="#15131f"/><rect x="-150" y="48" width="300" height="18" fill="#15131f"/><rect x="-150" y="70" width="300" height="20" fill="#15131f"/></g>
+      <line x1="-210" y1="0" x2="210" y2="0" stroke="#ff2e93" stroke-width="4"/>
+      <line x1="-210" y1="0" x2="210" y2="0" stroke="#7b2ff7" stroke-width="2" opacity=".8"/><line x1="-210" y1="5" x2="210" y2="5" stroke="#7b2ff7" stroke-width="2" opacity=".8"/><line x1="-210" y1="12" x2="210" y2="12" stroke="#7b2ff7" stroke-width="2" opacity=".8"/><line x1="-210" y1="21" x2="210" y2="21" stroke="#7b2ff7" stroke-width="2" opacity=".8"/><line x1="-210" y1="32" x2="210" y2="32" stroke="#7b2ff7" stroke-width="2" opacity=".8"/><line x1="-210" y1="45" x2="210" y2="45" stroke="#7b2ff7" stroke-width="2" opacity=".8"/><line x1="-210" y1="60" x2="210" y2="60" stroke="#7b2ff7" stroke-width="2" opacity=".8"/>
+      <line x1="0" y1="0" x2="-300" y2="190" stroke="#7b2ff7" stroke-width="2" opacity=".7"/><line x1="0" y1="0" x2="-240" y2="190" stroke="#7b2ff7" stroke-width="2" opacity=".7"/><line x1="0" y1="0" x2="-180" y2="190" stroke="#7b2ff7" stroke-width="2" opacity=".7"/><line x1="0" y1="0" x2="-120" y2="190" stroke="#7b2ff7" stroke-width="2" opacity=".7"/><line x1="0" y1="0" x2="-60" y2="190" stroke="#7b2ff7" stroke-width="2" opacity=".7"/><line x1="0" y1="0" x2="0" y2="190" stroke="#7b2ff7" stroke-width="2" opacity=".7"/><line x1="0" y1="0" x2="60" y2="190" stroke="#7b2ff7" stroke-width="2" opacity=".7"/><line x1="0" y1="0" x2="120" y2="190" stroke="#7b2ff7" stroke-width="2" opacity=".7"/><line x1="0" y1="0" x2="180" y2="190" stroke="#7b2ff7" stroke-width="2" opacity=".7"/><line x1="0" y1="0" x2="240" y2="190" stroke="#7b2ff7" stroke-width="2" opacity=".7"/><line x1="0" y1="0" x2="300" y2="190" stroke="#7b2ff7" stroke-width="2" opacity=".7"/>
+      <g fill="#15131f"><rect x="-190" y="-30" width="10" height="40"/><path d="M-185,-60 l-22,14 22,8 -18,12 18,8 -16,12 16,6" stroke="#15131f" stroke-width="6" fill="none"/></g>
+      <text x="0" y="210" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="800" font-size="34" letter-spacing="10" fill="#ff2e93">OUTRUN</text></g>
+</svg>

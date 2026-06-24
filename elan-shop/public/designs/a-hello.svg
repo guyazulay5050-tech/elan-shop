@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1100">
+  <defs>
+    <radialGradient id="bg" cx=".5" cy=".42" r=".75"><stop offset="0" stop-color="#f0ece4"/><stop offset="1" stop-color="#dcd4c6"/></radialGradient>
+    <linearGradient id="fab" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#17171d"/><stop offset="1" stop-color="#0d0d12"/></linearGradient>
+    <filter id="glow" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    
+  </defs>
+  <rect width="1000" height="1100" fill="url(#bg)"/>
+  <ellipse cx="500" cy="980" rx="300" ry="42" fill="#000" opacity=".10"/>
+  <path d="M335,150 C360,140 380,138 392,150 C420,196 580,196 608,150 C620,138 640,140 665,150 L835,250 C852,262 856,280 847,298 L788,424 C780,442 760,446 746,434 L726,418 L726,930 C726,953 711,968 688,968 L312,968 C289,968 274,953 274,930 L274,418 L254,434 C240,446 220,442 212,424 L153,298 C144,280 148,262 165,250 Z" fill="url(#fab)" stroke="rgba(0,0,0,.18)" stroke-width="2"/>
+  <path d="M392,150 C420,196 580,196 608,150" fill="none" stroke="#0d0d12" stroke-width="12" opacity=".8"/>
+  <path d="M386,158 C418,206 582,206 614,158" fill="none" stroke="rgba(0,0,0,.12)" stroke-width="3"/>
+  <g transform="translate(500 560)">
+      <text x="0" y="-30" text-anchor="middle" font-family="Consolas, "Courier New", monospace" font-weight="700" font-size="68" letter-spacing="2" fill="#39ff88" filter="url(#glow)">HELLO</text>
+      <text x="0" y="48" text-anchor="middle" font-family="Consolas, "Courier New", monospace" font-weight="700" font-size="68" letter-spacing="2" fill="#39ff88" filter="url(#glow)">WORLD</text>
+      <rect x="-150" y="60" width="14" height="40" rx="7" fill="#39ff88" opacity=".85"/><rect x="-110" y="60" width="14" height="74" rx="7" fill="#39ff88" opacity=".85"/><rect x="-70" y="60" width="14" height="108" rx="7" fill="#39ff88" opacity=".85"/><rect x="-30" y="60" width="14" height="40" rx="7" fill="#39ff88" opacity=".85"/><rect x="10" y="60" width="14" height="74" rx="7" fill="#39ff88" opacity=".85"/><rect x="50" y="60" width="14" height="108" rx="7" fill="#39ff88" opacity=".85"/><rect x="90" y="60" width="14" height="40" rx="7" fill="#39ff88" opacity=".85"/><rect x="130" y="60" width="14" height="74" rx="7" fill="#39ff88" opacity=".85"/>
+      <circle cx="-130" cy="150" r="6" fill="#39ff88"/><circle cx="-78" cy="176" r="6" fill="#39ff88"/><circle cx="-26" cy="150" r="6" fill="#39ff88"/><circle cx="26" cy="176" r="6" fill="#39ff88"/><circle cx="78" cy="150" r="6" fill="#39ff88"/><circle cx="130" cy="176" r="6" fill="#39ff88"/>
+      <text x="0" y="210" text-anchor="middle" font-family="Consolas, "Courier New", monospace" font-size="22" letter-spacing="6" fill="#1f8f4f">> SYSTEM ONLINE_</text></g>
+</svg>

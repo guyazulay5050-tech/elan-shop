@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1100">
+  <defs>
+    <radialGradient id="bg" cx=".5" cy=".42" r=".75"><stop offset="0" stop-color="#f0ece4"/><stop offset="1" stop-color="#dcd4c6"/></radialGradient>
+    <linearGradient id="fab" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#17171d"/><stop offset="1" stop-color="#0d0d12"/></linearGradient>
+    <filter id="glow" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <linearGradient id="tg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff8a2a"/><stop offset="1" stop-color="#e85d04"/></linearGradient>
+  </defs>
+  <rect width="1000" height="1100" fill="url(#bg)"/>
+  <ellipse cx="500" cy="980" rx="300" ry="42" fill="#000" opacity=".10"/>
+  <path d="M335,150 C360,140 380,138 392,150 C420,196 580,196 608,150 C620,138 640,140 665,150 L835,250 C852,262 856,280 847,298 L788,424 C780,442 760,446 746,434 L726,418 L726,930 C726,953 711,968 688,968 L312,968 C289,968 274,953 274,930 L274,418 L254,434 C240,446 220,442 212,424 L153,298 C144,280 148,262 165,250 Z" fill="url(#fab)" stroke="rgba(0,0,0,.18)" stroke-width="2"/>
+  <path d="M392,150 C420,196 580,196 608,150" fill="none" stroke="#0d0d12" stroke-width="12" opacity=".8"/>
+  <path d="M386,158 C418,206 582,206 614,158" fill="none" stroke="rgba(0,0,0,.12)" stroke-width="3"/>
+  <g transform="translate(500 560)">
+      <circle cx="150" cy="0" r="6" fill="#ff8a2a" opacity=".8"/><circle cx="135.91485505499116" cy="79.93879431177635" r="10" fill="#8a2be2" opacity=".8"/><circle cx="57.477160953740224" cy="144.56059047686333" r="14" fill="#8a2be2" opacity=".8"/><circle cx="-46.3525491562421" cy="114.12678195541844" r="18" fill="#ff8a2a" opacity=".8"/><circle cx="-135.91485505499116" cy="79.93879431177636" r="6" fill="#8a2be2" opacity=".8"/><circle cx="-186" cy="1.8614631347039768e-14" r="10" fill="#8a2be2" opacity=".8"/><circle cx="-121.35254915624212" cy="-70.53423027509676" r="14" fill="#ff8a2a" opacity=".8"/><circle cx="-51.91485505499119" cy="-129.34368621614087" r="18" fill="#8a2be2" opacity=".8"/><circle cx="57.47716095374018" cy="-144.56059047686335" r="6" fill="#8a2be2" opacity=".8"/><circle cx="121.3525491562421" cy="-70.5342302750968" r="10" fill="#ff8a2a" opacity=".8"/>
+      <path d="M-120,-90 L-70,-30 -130,-10 Z M120,-90 L70,-30 130,-10 Z" fill="url(#tg)"/>
+      <path d="M-110,-30 C-130,60 -70,150 0,150 C70,150 130,60 110,-30 C70,-70 -70,-70 -110,-30 Z" fill="url(#tg)" stroke="#1c1c1c" stroke-width="4"/>
+      <path d="M-70,-20 q-30,10 -44,40 M70,-20 q30,10 44,40 M-86,30 q-24,4 -40,24 M86,30 q24,4 40,24" stroke="#1c1c1c" stroke-width="9" stroke-linecap="round" fill="none"/>
+      <path d="M-58,10 l34,8 -34,12 Z M58,10 l-34,8 34,12 Z" fill="#1c1c1c"/>
+      <circle cx="-34" cy="18" r="9" fill="#1c1c1c"/><circle cx="34" cy="18" r="9" fill="#1c1c1c"/>
+      <path d="M0,60 q-22,16 -44,6 M0,60 q22,16 44,6 M0,55 L-14,80 14,80 Z" fill="#fff" stroke="#1c1c1c" stroke-width="4"/>
+      <text x="0" y="205" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="900" font-size="34" letter-spacing="6" fill="#fff">UNTAMED</text></g>
+</svg>

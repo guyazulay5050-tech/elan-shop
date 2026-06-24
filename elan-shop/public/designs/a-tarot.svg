@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1100">
+  <defs>
+    <radialGradient id="bg" cx=".5" cy=".42" r=".75"><stop offset="0" stop-color="#f0ece4"/><stop offset="1" stop-color="#dcd4c6"/></radialGradient>
+    <linearGradient id="fab" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#17171d"/><stop offset="1" stop-color="#0d0d12"/></linearGradient>
+    <filter id="glow" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    
+  </defs>
+  <rect width="1000" height="1100" fill="url(#bg)"/>
+  <ellipse cx="500" cy="980" rx="300" ry="42" fill="#000" opacity=".10"/>
+  <path d="M335,150 C360,140 380,138 392,150 C420,196 580,196 608,150 C620,138 640,140 665,150 L835,250 C852,262 856,280 847,298 L788,424 C780,442 760,446 746,434 L726,418 L726,930 C726,953 711,968 688,968 L312,968 C289,968 274,953 274,930 L274,418 L254,434 C240,446 220,442 212,424 L153,298 C144,280 148,262 165,250 Z" fill="url(#fab)" stroke="rgba(0,0,0,.18)" stroke-width="2"/>
+  <path d="M392,150 C420,196 580,196 608,150" fill="none" stroke="#0d0d12" stroke-width="12" opacity=".8"/>
+  <path d="M386,158 C418,206 582,206 614,158" fill="none" stroke="rgba(0,0,0,.12)" stroke-width="3"/>
+  <g transform="translate(500 560)">
+      <rect x="-150" y="-210" width="300" height="420" rx="14" fill="none" stroke="#d4af37" stroke-width="3"/>
+      <rect x="-138" y="-198" width="276" height="396" rx="10" fill="none" stroke="#d4af37" stroke-width="1.2"/>
+      <circle cx="0" cy="0" r="0"/><circle cx="0" cy="0" r="0"/><circle cx="0" cy="0" r="0"/><circle cx="0" cy="0" r="0"/>
+      <text x="0" y="-165" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="20" letter-spacing="6" fill="#d4af37">THE CREATOR</text>
+      <circle cx="0" cy="-30" r="52" fill="none" stroke="#fff" stroke-width="2"/>
+      <circle cx="0" cy="-30" r="30" fill="#fff" opacity=".22" filter="url(#glow)"/>
+      <line x1="56" y1="-30" x2="72" y2="-30" stroke="#d4af37" stroke-width="2"/><line x1="48.49742261192857" y1="-2.0000000000000036" x2="62.353829072479584" y2="5.999999999999993" stroke="#d4af37" stroke-width="2"/><line x1="28.000000000000007" y1="18.497422611928563" x2="36.00000000000001" y2="32.35382907247958" stroke="#d4af37" stroke-width="2"/><line x1="3.429011037612589e-15" y1="26" x2="4.408728476930472e-15" y2="42" stroke="#d4af37" stroke-width="2"/><line x1="-27.999999999999986" y1="18.49742261192857" x2="-35.999999999999986" y2="32.353829072479584" stroke="#d4af37" stroke-width="2"/><line x1="-48.49742261192857" y1="-2.0000000000000036" x2="-62.353829072479584" y2="5.999999999999993" stroke="#d4af37" stroke-width="2"/><line x1="-56" y1="-29.999999999999993" x2="-72" y2="-29.999999999999993" stroke="#d4af37" stroke-width="2"/><line x1="-48.49742261192856" y1="-58.00000000000001" x2="-62.35382907247958" y2="-66" stroke="#d4af37" stroke-width="2"/><line x1="-28.000000000000025" y1="-78.49742261192856" x2="-36.00000000000003" y2="-92.35382907247957" stroke="#d4af37" stroke-width="2"/><line x1="-1.0287033112837767e-14" y1="-86" x2="-1.3226185430791413e-14" y2="-102" stroke="#d4af37" stroke-width="2"/><line x1="28.000000000000007" y1="-78.49742261192856" x2="36.00000000000001" y2="-92.35382907247958" stroke="#d4af37" stroke-width="2"/><line x1="48.49742261192855" y1="-58.00000000000003" x2="62.35382907247956" y2="-66.00000000000003" stroke="#d4af37" stroke-width="2"/>
+      <g stroke="#d4af37" stroke-width="3" fill="none">
+        <rect x="-34" y="60" width="68" height="36" rx="6"/>
+        <path d="M-26,60 V26 M-8,60 V18 M10,60 V18 M28,60 V26"/>
+        <path d="M-26,26 q-10,-6 -16,4 M28,26 q10,-6 16,4"/></g>
+      <text x="0" y="180" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="30" fill="#d4af37">0</text></g>
+</svg>
